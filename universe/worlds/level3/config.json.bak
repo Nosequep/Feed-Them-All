@@ -1,0 +1,86 @@
+{
+  "Version": 4,
+  "UUID": {
+    "$binary": "KmGYhS7sRGyEBBgZlG2H5w==",
+    "$type": "04"
+  },
+  "DisplayName": "Default Void",
+  "Seed": 1782031866628,
+  "SpawnProvider": {
+    "Id": "Global",
+    "SpawnPoint": {
+      "X": -13.744912147521973,
+      "Y": 80.0,
+      "Z": 0.5659928321838379,
+      "Pitch": -0.3008171617984772,
+      "Yaw": -90.34040069580078,
+      "Roll": 0.0
+    }
+  },
+  "WorldGen": {
+    "Type": "HytaleGenerator",
+    "WorldStructure": "Default_Void"
+  },
+  "WorldMap": {
+    "Type": "WorldGen"
+  },
+  "ChunkStorage": {
+    "Type": "Hytale"
+  },
+  "ChunkConfig": {},
+  "IsTicking": true,
+  "IsBlockTicking": true,
+  "IsPvpEnabled": false,
+  "IsFallDamageEnabled": true,
+  "IsGameTimePaused": true,
+  "GameTime": "0001-01-13T20:39:10.498943886Z",
+  "ClientEffects": {
+    "SunHeightPercent": 100.0,
+    "SunAngleDegrees": 0.0,
+    "BloomIntensity": 0.30000001192092896,
+    "BloomPower": 8.0,
+    "SunIntensity": 0.25,
+    "SunshaftIntensity": 0.30000001192092896,
+    "SunshaftScaleFactor": 4.0
+  },
+  "RequiredPlugins": {},
+  "GameMode": "Adventure",
+  "IsSpawningNPC": true,
+  "IsBlockSpawnersEnabled": true,
+  "IsSpawnMarkersEnabled": true,
+  "IsAllNPCFrozen": false,
+  "GameplayConfig": "Default",
+  "IsCompassUpdating": true,
+  "IsSavingPlayers": true,
+  "IsSavingChunks": true,
+  "SaveNewChunks": true,
+  "IsUnloadingChunks": true,
+  "IsObjectiveMarkersEnabled": true,
+  "DeleteOnUniverseStart": false,
+  "DeleteOnRemove": false,
+  "DisabledFluidTickers": [],
+  "ResourceStorage": {
+    "Type": "Hytale"
+  },
+  "Plugin": {
+    "Instance": {
+      "RemovalConditions": [],
+      "ReturnPoint": {
+        "World": {
+          "$binary": "TPNAGli/R2C41FJ2VTykUA==",
+          "$type": "04"
+        },
+        "ReturnPoint": {
+          "X": -10.033395767211914,
+          "Y": 80.0,
+          "Z": 0.9044904112815857,
+          "Pitch": -0.2782495617866516,
+          "Yaw": 1.5420936346054077,
+          "Roll": 0.0
+        },
+        "ReturnOnReconnect": false
+      },
+      "PreventReconnection": false
+    }
+  }
+}

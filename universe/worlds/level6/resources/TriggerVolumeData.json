@@ -1,0 +1,902 @@
+{
+  "Volumes": {
+    "tv_fgo8ae": {
+      "Position": {
+        "X": 24.0,
+        "Y": 84.0,
+        "Z": 0.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -2.0,
+          "Z": -3.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 3.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "TagCondition",
+          "Event": "TAG_ADDED",
+          "Source": "Self",
+          "TagKey": "open",
+          "TagValue": "true",
+          "Inverted": false,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "PastePrefab",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.5,
+          "PrefabList": "",
+          "Prefab": "barn_door_open_frame1",
+          "Position": {
+            "X": -1.0,
+            "Y": -2.0,
+            "Z": 0.0
+          },
+          "AtVolumeOrigin": true,
+          "ShowParticles": false
+        },
+        {
+          "Type": "PastePrefab",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "PrefabList": "",
+          "Prefab": "barn_door_open_frame2",
+          "Position": {
+            "X": -1.0,
+            "Y": -2.0,
+            "Z": 0.0
+          },
+          "AtVolumeOrigin": true,
+          "ShowParticles": false
+        },
+        {
+          "Type": "PastePrefab",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.5,
+          "PrefabList": "",
+          "Prefab": "barn_door_open",
+          "Position": {
+            "X": -1.0,
+            "Y": -2.0,
+            "Z": 0.0
+          },
+          "AtVolumeOrigin": true,
+          "ShowParticles": false
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "PastePrefab",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.600000023841858,
+          "PrefabList": "",
+          "Prefab": "barn_door",
+          "Position": {
+            "X": -1.0,
+            "Y": -2.0,
+            "Z": 0.0
+          },
+          "AtVolumeOrigin": true,
+          "ShowParticles": false
+        }
+      ],
+      "TargetTypes": [
+        "Player",
+        "Npc",
+        "ItemDrop",
+        "Projectile"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "open": "false"
+      }
+    },
+    "tv_751772": {
+      "Position": {
+        "X": 1.0,
+        "Y": 89.0,
+        "Z": 1.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "TagCondition",
+          "Event": "TAG_ADDED",
+          "Source": "Self",
+          "TagKey": "score",
+          "TagValue": "2",
+          "Inverted": false,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "open",
+          "TagValue": "true",
+          "MatchKey": "open",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "SFX_Chest_Legendary_FirstOpen_Player",
+          "Volume": 1.0,
+          "Pitch": 1.0,
+          "Location": "VolumeCenter",
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "open",
+          "TagValue": "false",
+          "MatchKey": "open",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.600000023841858,
+          "SoundEvent": "SFX_Door_Temple_Light_Close",
+          "Volume": 1.0,
+          "Pitch": 1.0,
+          "Location": "VolumeCenter",
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "score": "0"
+      }
+    },
+    "tv_y51nmv": {
+      "Position": {
+        "X": 1.0,
+        "Y": 80.0,
+        "Z": 4.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "GroupId": "tvg_jlx8tydc",
+      "KeepLoaded": false
+    },
+    "tv_9yg092": {
+      "Position": {
+        "X": -2.0,
+        "Y": 80.0,
+        "Z": 4.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "GroupId": "tvg_jlx8tydc",
+      "KeepLoaded": false
+    },
+    "tv_1bazpt": {
+      "Position": {
+        "X": -2.0,
+        "Y": 81.0,
+        "Z": 1.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0000001509957877,
+          "Y": -1.0,
+          "Z": -1.0000001509957877
+        },
+        "Max": {
+          "X": 1.0000001509957877,
+          "Y": 1.0,
+          "Z": 1.0000001509957877
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Source": "Self",
+          "TagKey": "food_amount",
+          "TagValue": "1",
+          "Inverted": false,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Entry": 1,
+          "Source": "Self",
+          "TagKey": "food_amount",
+          "TagValue": "1",
+          "Inverted": true,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Source": "Self",
+          "TagKey": "completed",
+          "TagValue": "false",
+          "Inverted": false,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Entry": 1,
+          "Source": "Self",
+          "TagKey": "completed",
+          "TagValue": "true",
+          "Inverted": false,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "completed",
+          "TagValue": "true",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Increment",
+          "TagKey": "score",
+          "TagValue": "1",
+          "MatchKey": "score",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Entry": 1,
+          "Operation": "Set",
+          "TagKey": "completed",
+          "TagValue": "false",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Entry": 1,
+          "Operation": "Increment",
+          "TagKey": "score",
+          "TagValue": "-1",
+          "MatchKey": "score",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "PlayAnimation",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "NpcType": "Chicken_Chick_Character",
+          "Animation": "Eat",
+          "Target": "NpcsInVolume",
+          "Duration": 0.0,
+          "Stop": false
+        },
+        {
+          "Type": "PlayAnimation",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Entry": 1,
+          "NpcType": "Chicken_Chick_Character",
+          "Animation": "Alerted",
+          "Target": "NpcsInVolume",
+          "Duration": 0.0,
+          "Stop": false
+        },
+        {
+          "Type": "PlayVfx",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Entry": 1,
+          "ParticleSystem": "Alerted",
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "AtEntity": false,
+          "Scale": 1.0,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Duration": 0.0
+        }
+      ],
+      "TargetTypes": [
+        "Npc"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "food_amount": "0",
+        "completed": "false"
+      }
+    },
+    "tv_m2myl6": {
+      "Position": {
+        "X": 4.0,
+        "Y": 80.0,
+        "Z": -2.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "GroupId": "tvg_jlx8tydc",
+      "KeepLoaded": false
+    },
+    "tv_x6m20q": {
+      "Position": {
+        "X": 1.0,
+        "Y": 80.0,
+        "Z": -2.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "GroupId": "tvg_jlx8tydc",
+      "KeepLoaded": false
+    },
+    "tv_agdjpx": {
+      "Position": {
+        "X": 4.0,
+        "Y": 81.0,
+        "Z": 4.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Source": "Self",
+          "TagKey": "food_amount",
+          "TagValue": "1",
+          "Inverted": false,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Entry": 1,
+          "Source": "Self",
+          "TagKey": "food_amount",
+          "TagValue": "1",
+          "Inverted": true,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Source": "Self",
+          "TagKey": "completed",
+          "TagValue": "false",
+          "Inverted": false,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Entry": 1,
+          "Source": "Self",
+          "TagKey": "completed",
+          "TagValue": "true",
+          "Inverted": false,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "completed",
+          "TagValue": "true",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Increment",
+          "TagKey": "score",
+          "TagValue": "1",
+          "MatchKey": "score",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Entry": 1,
+          "Operation": "Set",
+          "TagKey": "completed",
+          "TagValue": "false",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Entry": 1,
+          "Operation": "Increment",
+          "TagKey": "score",
+          "TagValue": "-1",
+          "MatchKey": "score",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "PlayAnimation",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "NpcType": "Chicken_Chick_Character",
+          "Animation": "Eat",
+          "Target": "NpcsInVolume",
+          "Duration": 0.0,
+          "Stop": false
+        },
+        {
+          "Type": "PlayAnimation",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Entry": 1,
+          "NpcType": "Chicken_Chick_Character",
+          "Animation": "Alerted",
+          "Target": "NpcsInVolume",
+          "Duration": 0.0,
+          "Stop": false
+        },
+        {
+          "Type": "PlayVfx",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Entry": 1,
+          "ParticleSystem": "Alerted",
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "AtEntity": false,
+          "Scale": 1.0,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Duration": 0.0
+        }
+      ],
+      "TargetTypes": [
+        "Npc"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "food_amount": "0",
+        "completed": "false"
+      }
+    },
+    "tv_lfw17r": {
+      "Position": {
+        "X": -2.0,
+        "Y": 80.0,
+        "Z": -2.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "GroupId": "tvg_jlx8tydc",
+      "KeepLoaded": false
+    },
+    "tv_4wf1ib": {
+      "Position": {
+        "X": -10.0,
+        "Y": 80.0,
+        "Z": 13.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_k9e096": {
+      "Position": {
+        "X": 1.0,
+        "Y": 80.0,
+        "Z": 1.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "GroupId": "tvg_jlx8tydc",
+      "KeepLoaded": false
+    },
+    "tv_zwi5cn": {
+      "Position": {
+        "X": -8.0,
+        "Y": 81.0,
+        "Z": 0.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -1.0,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 1.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "TagCondition",
+          "Event": "ENTER",
+          "Source": "Self",
+          "TagKey": "activated",
+          "TagValue": "",
+          "Inverted": true,
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Feed them all!!",
+          "SecondaryTitle": "Level 6",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "activated",
+          "TagValue": "true",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "GiveItem",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Item": "Food",
+          "Quantity": 1,
+          "OverflowBehavior": "DropRemainder"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_xwhmvq": {
+      "Position": {
+        "X": 4.0,
+        "Y": 80.0,
+        "Z": 1.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "GroupId": "tvg_jlx8tydc",
+      "KeepLoaded": false
+    }
+  },
+  "Groups": {
+    "tvg_jlx8tydc": {
+      "Origin": {
+        "X": 1.0,
+        "Y": 80.0,
+        "Z": 1.0
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "BLOCK_PLACED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Increment",
+          "TagKey": "food_amount",
+          "TagValue": "1",
+          "MatchKey": "food_amount",
+          "MatchValue": "",
+          "Radius": 5.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "BLOCK_BROKEN",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Increment",
+          "TagKey": "food_amount",
+          "TagValue": "-1",
+          "MatchKey": "food_amount",
+          "MatchValue": "",
+          "Radius": 5.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "Color": 13656208
+    }
+  }
+}

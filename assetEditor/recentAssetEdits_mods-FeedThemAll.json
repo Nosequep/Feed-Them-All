@@ -1,0 +1,130 @@
+{
+  "Assets": [
+    {
+      "Path": "Server\\NPC\\Roles\\Creature\\Livestock\\Pig_Character.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T03:19:54.982269Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal_Level3.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:33:35.706601100Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Models\\Livestock\\Pig_Character.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T00:12:24.813986900Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal_Level9.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:39:45.047613800Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Models\\Livestock\\Chick_Character.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T04:44:46.057803100Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal\\Level3_Portal.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-21T09:17:11.185293200Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal\\Forgotten_Temple\\Level2_Portal.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-21T03:51:14.600100200Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal_Level4.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:34:43.850428900Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal_Level7.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:37:53.276295800Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal\\Forgotten_Temple\\Test_Portal.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-21T09:27:22.141762400Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal\\Level2_Portal_V1.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-21T05:52:13.647585Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal_Level2.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:31:12.237067Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal_Level8.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:38:59.661958200Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal_Level5.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:35:44.703883Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\NPC\\Roles\\Creature\\Livestock\\Chicken_Chick_Character.json",
+      "State": "New",
+      "LastModificationTimestamp": "2026-06-22T04:43:33.477097300Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Ingredient\\Food.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:19:52.909599900Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Tool\\Feedbag\\Food.json",
+      "State": "New",
+      "LastModificationTimestamp": "2026-06-22T07:50:07.571545100Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    },
+    {
+      "Path": "Server\\Item\\Items\\Portal_Level6.json",
+      "State": "Changed",
+      "LastModificationTimestamp": "2026-06-22T06:36:38.028684400Z",
+      "LastModificationPlayerUuid": "9c856f18-9bfd-4ff1-a324-c2b1cfc446ee",
+      "LastModificationUsername": "poupapitas"
+    }
+  ]
+}

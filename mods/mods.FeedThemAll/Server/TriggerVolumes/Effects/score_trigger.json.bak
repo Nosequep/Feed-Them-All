@@ -1,0 +1,46 @@
+{
+  "Conditions": [
+    {
+      "Type": "TagCondition",
+      "Event": "TAG_ADDED",
+      "Source": "Self",
+      "TagKey": "score",
+      "TagValue": "1",
+      "Inverted": false,
+      "MatchKey": "",
+      "MatchValue": "",
+      "Radius": 50.0,
+      "Center": "Volume"
+    }
+  ],
+  "Effects": [
+    {
+      "Type": "ModifyTags",
+      "Event": "TAG_ADDED",
+      "Interval": 0.0,
+      "Delay": 0.0,
+      "Operation": "Set",
+      "TagKey": "open",
+      "TagValue": "true",
+      "MatchKey": "open",
+      "MatchValue": "",
+      "Radius": 50.0,
+      "Center": "Volume"
+    }
+  ],
+  "RejectionEffects": [
+    {
+      "Type": "ModifyTags",
+      "Event": "TAG_ADDED",
+      "Interval": 0.0,
+      "Delay": 0.0,
+      "Operation": "Set",
+      "TagKey": "open",
+      "TagValue": "false",
+      "MatchKey": "open",
+      "MatchValue": "",
+      "Radius": 50.0,
+      "Center": "Volume"
+    }
+  ]
+}

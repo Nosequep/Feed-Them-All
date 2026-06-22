@@ -1,0 +1,24 @@
+{
+  "Effects": [
+    {
+      "Type": "ReplaceBlockType",
+      "Event": "TAG_ADDED",
+      "Interval": 0.0,
+      "Delay": 0.0,
+      "FromBlockTypes": [
+        "Ingredient_Flour"
+      ],
+      "ToBlockType": "Empty",
+      "Bounds": "Shape",
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "Offset": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "Rotation": "None"
+    }
+  ]
+}

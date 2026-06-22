@@ -1,0 +1,76 @@
+{
+  "Conditions": [
+    {
+      "Type": "TagCondition",
+      "Event": "TAG_ADDED",
+      "Source": "Self",
+      "TagKey": "score",
+      "TagValue": "4",
+      "Inverted": false,
+      "MatchKey": "",
+      "MatchValue": "",
+      "Radius": 50.0,
+      "Center": "Volume"
+    }
+  ],
+  "Effects": [
+    {
+      "Type": "ModifyTags",
+      "Event": "TAG_ADDED",
+      "Interval": 0.0,
+      "Delay": 0.0,
+      "Operation": "Set",
+      "TagKey": "open",
+      "TagValue": "true",
+      "MatchKey": "open",
+      "MatchValue": "",
+      "Radius": 50.0,
+      "Center": "Volume"
+    },
+    {
+      "Type": "PlaySound",
+      "Event": "TAG_ADDED",
+      "Interval": 0.0,
+      "Delay": 0.0,
+      "SoundEvent": "SFX_Chest_Legendary_FirstOpen_Player",
+      "Volume": 1.0,
+      "Pitch": 1.0,
+      "Location": "VolumeCenter",
+      "Offset": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    }
+  ],
+  "RejectionEffects": [
+    {
+      "Type": "ModifyTags",
+      "Event": "TAG_ADDED",
+      "Interval": 0.0,
+      "Delay": 0.0,
+      "Operation": "Set",
+      "TagKey": "open",
+      "TagValue": "false",
+      "MatchKey": "open",
+      "MatchValue": "",
+      "Radius": 50.0,
+      "Center": "Volume"
+    },
+    {
+      "Type": "PlaySound",
+      "Event": "TAG_ADDED",
+      "Interval": 0.0,
+      "Delay": 1.600000023841858,
+      "SoundEvent": "SFX_Door_Temple_Light_Close",
+      "Volume": 1.0,
+      "Pitch": 1.0,
+      "Location": "VolumeCenter",
+      "Offset": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    }
+  ]
+}
